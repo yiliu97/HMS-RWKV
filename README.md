@@ -168,11 +168,13 @@ their original accuracy. Running `python train.py --dataset Widar` (or
 ## Citation
 
 ```bibtex
-@article{liu2026hmsrwkv,
-  title   = {HMS-RWKV: A Hybrid Multi-Scale Model with Spatial-Temporal
-             Adaptive Fusion for Efficient WiFi Sensing},
-  author  = {Liu, Yi and Sheng, Zhenguo},
-  year    = {2026}
+@inproceedings{liu2026hms,
+  title={HMS-RWKV: A Hybrid Multi-Scale Model with Spatial-Temporal Adaptive Fusion for Efficient WiFi Sensing},
+  author={Liu, Yi and Sheng, Zhengguo},
+  booktitle={ICC 2026-IEEE International Conference on Communications},
+  pages={1--6},
+  year={2026},
+  organization={IEEE}
 }
 ```
 
